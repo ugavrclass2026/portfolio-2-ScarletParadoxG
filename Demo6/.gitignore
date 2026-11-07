@@ -1,0 +1,14 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and tool settings
+.vscode/
+.idea/
+.claude/
+*.swp
+
+# Dependencies and logs, if tools are ever added
+node_modules/
+*.log
