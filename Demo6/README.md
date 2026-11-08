@@ -68,3 +68,8 @@ The same code runs on both. The game requests each feature as optional, so it us
 | `js/ui.js` | The menu and on-screen text inside the headset |
 | `js/config.js` | Game balance, such as difficulty and ghost stats |
 | `js/three.js` | Sets the three.js version used by every file |
+
+### Link
+https://scarletparadoxg.github.io/
+
+### Video
