@@ -12,8 +12,8 @@ I'm Charlie, a 4th year comp sci major. I have a particular fondness for game de
 
 | Demo | Link | Video | Purpose |
 |---|---|---|---|
-| Demo5 | https://scarletparadoxg.github.io | - | - |
-| Demo6 | - | - | - |
+| Demo5 | https://github.com/ugavrclass2026/portfolio-2-ScarletParadoxG/releases/tag/demo5 | - | Showcases AI personalities and emotive Avatars with motion tracking. |
+| Demo6 | https://scarletparadoxg.github.io | - | Showcases how mixed reality can interact with physical surfaces and use directional audio to direct user in AR space.  |
 
 # AI Tooling
 I used Claude AI's pro plan connected to the built-in Unity CLI that allowed it to directly build and test scenes. I issued commands through Claud's desktop application. I used opus 5.5.
