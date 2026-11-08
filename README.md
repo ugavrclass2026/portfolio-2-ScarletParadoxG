@@ -30,13 +30,21 @@ Afterward, I would scan through what the AI made to look for any obvious errors 
 
 Examples:
 "Some fixes:
+
 -Sam does not hold the phone properly, instead raising his arm way up high.
+
 -Sam's expressions are great, but he should also have lip sync with his speech if possible.
+
 -Sam is a tiny bit quiet, make him just a tad louder.
+
 -Make trigger or grip work for grabbing the phone."
 
+
 "Make these changes:
+
 -rifts on desks can have their tunnels be seen through the desk. I don't know if this issue can be fixed, but let me know.
+
 -Difficulty ramps a bit to slow, mostly because the amount of rifts is kept too small even after time passes.
+
 -Make all ghosts types the same color, make them visually distinct some other way, not just by size."
 
