@@ -29,6 +29,9 @@ I would always tell the AI to wait before doing the first build, and instead ask
 Afterward, I would scan through what the AI made to look for any obvious errors and tweak code I thought had issues. I would build, test the application, and repeatably playtest, noting down anything I wanted to fix. I would than instruct the AI to fix the issues, and repeated the test and fix loop until I was satisfied with the result. This usually took 5-6 iterations until I was satisfied with the result.
 
 Examples:
+
+1.
+
 "Some fixes:
 
 -Sam does not hold the phone properly, instead raising his arm way up high.
@@ -39,6 +42,7 @@ Examples:
 
 -Make trigger or grip work for grabbing the phone."
 
+2.
 
 "Make these changes:
 
