@@ -5,6 +5,10 @@ notorious Robo Gang, in a prison visiting booth. You sit across the glass from h
 out loud. He answers in character about his heists, his gang and his time inside, gestures as he talks, and reacts
 when you wave, point or knock on the glass. You can see your own robot body reflected in the window.
 
+## Purpose
+
+My main purpose for this demo was to showcase how an AI it's avatar could come together to play a character with a distinct personality and role. Rather than having the AI be a general assistant or trainer, I wanted to give it unique context that could allow it more chances to emote and just generally be silly. I put a focus on making Sam extra expressive to emphasize his character.
+
 ## How to play
 
 1. **Sit down** and put the headset on. The game lines your head up with the visitor's chair. If you shift in your
@@ -87,3 +91,5 @@ Socket.IO.
 	https://github.com/ugavrclass2026/portfolio-2-ScarletParadoxG/releases/tag/demo5
 
   ### Video
+
+  https://youtu.be/I-EOFKibvuI
