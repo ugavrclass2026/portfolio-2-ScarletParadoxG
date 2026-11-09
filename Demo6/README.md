@@ -10,6 +10,10 @@ Rifts open and close as you play, and the game gets harder over time. Your high 
 | Wisp | A weaving teardrop with one eye | 1 | Fast | 150 | 25 s |
 | Phantom | Large, with a toothed mouth and jagged hem | 5 | Slow | 300 | 50 s |
 
+## Purpose
+
+The primary thing I wanted to showcase with this demo was how directional audio can be used to aim a user's attention even within a mixed reality space. Mixed reality creates the unique opportunity to not only modify the user's reality with visuals, but also with sound. Combining these ideas into a game seemed interesting to me, so made it a core part of the game loop for this demo.
+
 ## Playing
 
 1. Finish room setup on your headset, including your walls and furniture.
@@ -70,6 +74,9 @@ The same code runs on both. The game requests each feature as optional, so it us
 | `js/three.js` | Sets the three.js version used by every file |
 
 ### Link
+
 https://scarletparadoxg.github.io/
 
 ### Video
+
+https://www.youtube.com/watch?v=RQ_8mfn7ObQ
